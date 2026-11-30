@@ -6,10 +6,6 @@ ITE442 Data Science and Big Data Analytics, Abu Dhabi University, Fall 2026.
 Haady Abdul Jabar V.A, Sulaiman Ahmed, Mohammed Shuhail, Mohammed Zahid and Faheem Mansoor.
 Instructor: Dr. Laiali Almazaydeh.
 
-> **The final code and results are on the branch [`phase5/simulation`](https://github.com/haady10/DrivePriority-AI_ITE442/tree/phase5/simulation).**
-> `main` stops at the merge of the Phase 5 simulation; the post hoc analysis (amendment A1), the result archives
-> and the last fixes were added on `phase5/simulation` afterwards.
-
 ## In one paragraph
 
 Disk-failure models are usually judged by classification metrics, but an operator can inspect only a few drives a
